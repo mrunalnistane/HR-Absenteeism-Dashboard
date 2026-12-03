@@ -1,3 +1,4 @@
+<img width="1280" height="800" alt="Screenshot 2026-12-03 at 10 40 43 PM" src="https://github.com/user-attachments/assets/f8c7f19b-f081-4049-a2db-6309a8a0c6cb" />
 # HR-Absenteeism-Dashboard
 HR Analytics Absentism Dashboard using Tableau
 # HR Absenteeism Dashboard | Tableau
